@@ -1,0 +1,11 @@
+# NO subas esto:
+.env
+node_modules/
+__pycache__/
+*.key
+*.pem
+secrets.json
+config.js
+.DS_Store
+.idea/
+.vscode/
